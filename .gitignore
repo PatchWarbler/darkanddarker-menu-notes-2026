@@ -1,0 +1,8 @@
+# h8v3-abb227
+.bundle/
+Thumbs.db
+tmp/
+vendor/
+*.tsbuildinfo
+coverage/
+# page-h8v3-abb227
